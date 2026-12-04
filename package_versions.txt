@@ -79,7 +79,7 @@ golang.org/x/text               v0.43.0                            go-module
 goodreads                       0.3.2                              python                      
 google-api-core                 2.45.0                             python                      
 google-api-python-client        2.202.0                            python                      
-google-auth                     2.63.2                             python                      
+google-auth                     2.63.3                             python                      
 google-auth-httplib2            0.4.4                              python                      
 google-auth-oauthlib            1.5.0                              python                      
 googleapis-common-protos        1.76.0                             python                      
@@ -103,7 +103,7 @@ html2text                       2025.4.15                          python
 httpcore                        1.0.9                              python                      
 httplib2                        0.32.1                             python                      
 httpx                           0.29.0                             python                      
-idna                            3.20                               python                      
+idna                            3.21                               python                      
 imagemagick                     8:6.9.12.98+dfsg1-5.2build2        deb                         
 imagemagick-6-common            8:6.9.12.98+dfsg1-5.2build2        deb                         
 imagemagick-6.q16               8:6.9.12.98+dfsg1-5.2build2        deb                         
