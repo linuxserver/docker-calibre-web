@@ -288,7 +288,7 @@ nose                            1.3.7                              python
 oauth2client                    4.1.3                              python                      
 oauthlib                        4.0.1                              python                      
 openssl                         3.0.13-0ubuntu3.18                 deb                         
-opentelemetry-api               1.45.3                             python                      
+opentelemetry-api               1.46.1                             python                      
 ordered-set                     4.1.0                              python                      
 outcome                         1.3.0.post0                        python                      
 packaging                       26.3                               python                      
@@ -366,7 +366,7 @@ sphinxcontrib-jquery            4.1                                python
 sphinxcontrib-jsmath            2.0.0                              python                      
 sphinxcontrib-qthelp            2.0.0                              python                      
 sphinxcontrib-serializinghtml   2.0.0                              python                      
-sqlalchemy                      2.1.9                              python                      
+sqlalchemy                      2.1.10                             python                      
 sqlalchemy-utils                0.43.0                             python                      
 sqlite3                         3.45.1-1ubuntu2.12                 deb                         
 stdlib                          go1.26.10                          go-module                   
@@ -404,7 +404,7 @@ x11-common                      1:7.7+23ubuntu3                    deb
 xdg-utils                       1.1.3-4.1ubuntu3                   deb                         
 xfonts-encodings                1:1.0.5-0ubuntu2                   deb                         
 xfonts-utils                    1:7.7+6build3                      deb                         
-xmltodict                       1.0.5                              python                      
+xmltodict                       1.0.6                              python                      
 zipp                            3.23.0                             python                      
 zipp                            4.1.2                              python                      
 zlib1g                          1:1.3.dfsg-3.1ubuntu2.3            deb                         
