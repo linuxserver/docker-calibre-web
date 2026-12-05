@@ -318,7 +318,7 @@ pygments                        2.21.0                             python
 pyopenssl                       22.0.0                             python                      
 pyparsing                       3.3.3                              python                      
 pypdf                           7.1.1                              python                      
-pyppmd                          1.3.2                              python                      
+pyppmd                          1.3.3                              python                      
 pysocks                         1.7.1                              python                      
 python-dateutil                 4.0.0                              python                      
 python-dotenv                   1.2.4                              python                      
