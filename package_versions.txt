@@ -70,7 +70,7 @@ gcc-14-base                     14.2.0-4ubuntu2~24.04.1            deb
 gevent                          26.9.0                             python                      
 ghostscript                     10.02.1~dfsg1-0ubuntu7.10          deb                         
 github.com/pgaskin/htmlstream   v0.0.4                             go-module                   
-github.com/pgaskin/kepubify/v5  v5.0.0                             go-module                   
+github.com/pgaskin/kepubify/v5  v5.1.0                             go-module                   
 github.com/spf13/pflag          v1.1.0                             go-module                   
 gnupg                           2.4.4-2ubuntu17.6                  deb                         
 gnupg-l10n                      2.4.4-2ubuntu17.6                  deb                         
@@ -174,7 +174,7 @@ libheif-plugin-aomdec           1.17.6-1ubuntu4.10                 deb
 libheif1                        1.17.6-1ubuntu4.10                 deb                         
 libhogweed6t64                  3.9.1-2.2build1.1                  deb                         
 libice6                         2:1.0.10-1build3                   deb                         
-libicu74                        74.2-1ubuntu3.2                    deb                         
+libicu74                        74.2-1ubuntu3.3                    deb                         
 libidn12                        1.42-1ubuntu0.1                    deb                         
 libidn2-0                       2.3.7-2build1.1                    deb                         
 libijs-0.35                     0.35-15.1build1                    deb                         
