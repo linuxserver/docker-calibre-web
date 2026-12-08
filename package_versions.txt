@@ -37,7 +37,7 @@ coreutils                       9.4-3ubuntu6.3                     deb
 cpp                             4:13.2.0-7ubuntu1                  deb                         
 cron                            3.0pl1-184ubuntu2                  deb                         
 cron-daemon-common              3.0pl1-184ubuntu2                  deb                         
-cryptography                    50.0.2                             python                      
+cryptography                    43.0.3                             python                      
 curl                            8.5.0-2ubuntu10.16                 deb                         
 dash                            0.5.12-6ubuntu5                    deb                         
 debconf                         1.5.86ubuntu1                      deb                         
@@ -313,9 +313,9 @@ pybcj                           1.0.8                              python
 pycountry                       22.3.5                             python                      
 pycparser                       3.12                               python                      
 pycryptodomex                   3.24.2                             python                      
-pydrive2                        1.21.2                             python                      
+pydrive2                        1.21.3                             python                      
 pygments                        2.21.0                             python                      
-pyopenssl                       22.0.0                             python                      
+pyopenssl                       24.2.1                             python                      
 pyparsing                       3.3.3                              python                      
 pypdf                           7.1.1                              python                      
 pyppmd                          1.3.3                              python                      
@@ -395,7 +395,6 @@ wand                            0.7.3                              python
 websocket-client                1.9.2                              python                      
 werkzeug                        3.1.9                              python                      
 wheel                           0.46.3                             python                      
-wheel                           0.48.0                             python                      
 wordninja                       2.0.0                              python                      
 wrapt                           2.5.2                              python                      
 wsproto                         1.3.2                              python                      
