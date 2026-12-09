@@ -79,7 +79,7 @@ golang.org/x/text               v0.43.0                            go-module
 goodreads                       0.3.2                              python                      
 google-api-core                 2.46.0                             python                      
 google-api-python-client        2.202.0                            python                      
-google-auth                     2.63.3                             python                      
+google-auth                     2.63.4                             python                      
 google-auth-httplib2            0.4.4                              python                      
 google-auth-oauthlib            1.5.0                              python                      
 googleapis-common-protos        1.76.0                             python                      
@@ -139,8 +139,8 @@ libblkid1                       2.39.3-9ubuntu6.7                  deb
 libbrotli1                      1.1.0-2ubuntu0.1                   deb                         
 libbsd0                         0.12.1-1build1.1                   deb                         
 libbz2-1.0                      1.0.8-5.1ubuntu0.1                 deb                         
-libc-bin                        2.39-0ubuntu8.12                   deb                         
-libc6                           2.39-0ubuntu8.12                   deb                         
+libc-bin                        2.39-0ubuntu8.13                   deb                         
+libc6                           2.39-0ubuntu8.13                   deb                         
 libcap-ng0                      0.8.4-2build2                      deb                         
 libcap2                         1:2.66-5ubuntu2.4                  deb                         
 libcom-err2                     1.47.0-2.4~exp1ubuntu4.1           deb                         
@@ -149,7 +149,7 @@ libcrypt1                       1:4.4.36-4build1                   deb
 libcups2t64                     2.4.7-1.2ubuntu7.14                deb                         
 libcurl4t64                     8.5.0-2ubuntu10.16                 deb                         
 libdb5.3t64                     5.3.28+dfsg2-7                     deb                         
-libdbus-1-3                     1.14.10-4ubuntu4.1                 deb                         
+libdbus-1-3                     1.14.10-4ubuntu4.2                 deb                         
 libdebconfclient0               0.271ubuntu3                       deb                         
 libdeflate0                     1.19-1build1.1                     deb                         
 libexpat1                       2.6.1-2ubuntu0.9                   deb                         
@@ -265,7 +265,7 @@ libxt6t64                       1:1.2.1-1.2build1                  deb
 libxxhash0                      0.8.2-2build1                      deb                         
 libzstd1                        1.5.5+dfsg2-2build1.1              deb                         
 limits                          5.8.0                              python                      
-locales                         2.39-0ubuntu8.12                   deb                         
+locales                         2.39-0ubuntu8.13                   deb                         
 login                           1:4.13+dfsg1-4ubuntu3.2            deb                         
 logsave                         1.47.0-2.4~exp1ubuntu4.1           deb                         
 lxml                            6.1.3                              python                      
@@ -403,7 +403,7 @@ x11-common                      1:7.7+23ubuntu3                    deb
 xdg-utils                       1.1.3-4.1ubuntu3                   deb                         
 xfonts-encodings                1:1.0.5-0ubuntu2                   deb                         
 xfonts-utils                    1:7.7+6build3                      deb                         
-xmltodict                       1.1.0                              python                      
+xmltodict                       1.1.1                              python                      
 zipp                            3.23.0                             python                      
 zipp                            4.1.2                              python                      
 zlib1g                          1:1.3.dfsg-3.1ubuntu2.3            deb                         
