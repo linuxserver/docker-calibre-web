@@ -11,7 +11,7 @@ attrs                           26.1.0                             python
 autocommand                     2.2.2                              python                      
 babel                           2.19.0                             python                      
 backports-tarfile               1.2.0                              python                      
-backports-zstd                  1.8.1                              python                      
+backports-zstd                  1.9.0                              python                      
 base-files                      13ubuntu10.5                       deb                         
 base-passwd                     3.6.3build1                        deb                         
 bash                            5.2.21-2ubuntu4                    deb                         
